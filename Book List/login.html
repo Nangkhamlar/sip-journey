@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./css/lib/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/lib/bootstrap-datepicker.min.css">
+    <link rel="stylesheet" href="./css/lib/select2.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" href="./images/library.png">
+</head>
+<body>
+    <div class="login-wrap">
+        <div class="login-card">
+            <div class="login-title text-center mb-4">
+                <img src="./images/library.png" width="130px" height="100px">
+                <h5>Book Library</h5>
+            </div>
+            <form class="needs-validation" novalidate>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email" required />
+                    <div class="invalid-feedback">Please enter your email.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control " id="password" placeholder="Enter your password"
+                        required />
+                    <div class="invalid-feedback">Please enter your password.</div>
+                </div>
+                <div class="mb-3 d-flex justify-content-between align-items-center">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="rememberMe">
+                        <label class="form-check-label" for="rememberMe">Remember me</label>
+                    </div>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mb-3 ">Login</button>
+
+                <div class="d-flex align-items-center mb-3">
+                    <hr class="flex-grow-1" />
+                    <span class="mx-3">Or sign in with</span>
+                    <hr class="flex-grow-1" />
+                </div>
+            </form>
+            <div class="d-flex  justify-content-between gap-3 mb-3">
+                <a href="https://google.com" class="btn btn-light text-dark ">
+                    <img src="./images/google.png" width="18" height="18" alt="Google logo" />
+                    Google
+                </a>
+                <a href="https://facebook.com" class="btn btn-light text-dark">
+                    <img src="./images/facebook.png" width="18" height="18" alt="Facebook logo " />
+                    Facebook
+                </a>
+            </div>
+            <div class="text-center">
+                <p class="mb-0">Don't have an account? <a href="#">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="./js/lib/jquery.min.js"></script>
+    <script src="./js/lib/bootstrap.min.js"></script>
+    <script src="./js/lib/bootstrap-datepicker.min.js"></script>
+    <script src="./js/lib/select2.min.js"></script>
+    <script src="./js/lib/datatables.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

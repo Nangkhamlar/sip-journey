@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Settings</title>
+    <link rel="stylesheet" href="./css/lib/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="./css/lib/bootstrap-datepicker.min.css">
+    <link rel="stylesheet" href="./css/lib/select2.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" href="./images/settingicon.png">
+    <style>
+        .tab-content-section {
+            display: none;
+        }
+
+        .tab-content-section.active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="loading">
+        <div>
+            <i class="fa fa-2x fa-spinner fa-spin"></i>
+        </div>
+        <div>Loading...</div>
+    </div>
+    </div>
+    <div id="main-content">
+        <div class="container-fluid ">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand">General Settings</a>
+                    <div>
+                        <a>Setting / General Settings</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="main-body">
+                <div class="main-menu-content ">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="tab-wrapper">
+                            <button class="nav-arrow" id="prevBtn">&laquo;</button>
+                            <div class="tab-scroll" id="tabScroll">
+                                <!-- Static Tab Buttons -->
+                                <button class="tab-button" data-target="setting">Setting</button>
+                                <button class="tab-button" data-target="notification">Notification</button>
+                                <button class="tab-button" data-target="reporting">Reporting</button>
+                            </div>
+                            <button class="nav-arrow" id="nextBtn">&raquo;</button>
+                        </div>
+                        <button class="btn btn-create d-flex justify-content-center align-items-center gap-1 ms-2 "
+                            data-bs-toggle="modal" data-bs-target="#tabModal">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                                class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                            </svg>Menu
+                        </button>
+                    </div>
+                </div>
+                <!-- Tab Content Sections -->
+                <div id="tabContents">
+                    <div class="tab-content-section" id="setting">
+                        <div class="main-content" id="settingInitialContent">
+                            <p>You can create new features</p>
+                            <button class="btn btn-create  d-flex justify-content-center align-items-center gap-1 "
+                                id="showSettingFormBtn" data-bs-toggle="modal" data-bs-target="#featureModal">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                                    class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                                </svg>Create</button>
+                        </div>
+                        <div class="main-feature-form setting" id="settingFeatureForm" style="display: none;">
+                            <div class="">
+                                <div class="mb-3">
+                                    <button
+                                        class="btn btn-create d-flex justify-content-center align-items-center gap-1 "
+                                        data-bs-toggle="modal" data-bs-target="#featureModal">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            fill="currentColor" class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                                        </svg>Feature</button>
+                                </div>
+                                <div id="featureList-setting"></div>
+                            </div>
+                            <div class="text-end">
+                                <button class="btn btn-cancel" type="submit">reset</button>
+                                <button class="btn btn-create" type="submit">Save</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-content-section " id="notification">
+                        <div class="main-content" id="notificationIntialContent">
+                            <p>You can create new features</p>
+                            <button class="btn btn-create  d-flex justify-content-center align-items-center gap-1 "
+                                id="showNotificationFormBtn" data-bs-toggle="modal" data-bs-target="#featureModal">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                                    class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                                </svg>Create</button>
+                        </div>
+                        <div class="main-feature-form" id="notificationFeatureForm" style="display: none;">
+                            <div class="">
+                                <div class="mb-3">
+                                    <button
+                                        class="btn btn-create d-flex justify-content-center align-items-center gap-1 "
+                                        data-bs-toggle="modal" data-bs-target="#featureModal">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            fill="currentColor" class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                                        </svg> Feature</button>
+                                </div>
+                                <div id="featureList-notification"></div>
+                            </div>
+                            <div class="text-end">
+                                <button class="btn btn-cancel" type="submit">reset</button>
+                                <button class="btn btn-create" type="submit">Save</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-content-section " id="reporting">
+                        <div class="main-content" id="reportingIntialContent">
+                            <p>You can create new features</p>
+                            <button class="btn btn-create  d-flex justify-content-center align-items-center gap-1 "
+                                id="showReportingFormBtn" data-bs-toggle="modal" data-bs-target="#featureModal">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                                    class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                                </svg>Create</button>
+                        </div>
+                        <div class="main-feature-form" id="reportingFeatureForm" style="display: none;">
+                            <div class="">
+                                <div class="mb-3">
+                                    <button
+                                        class="btn btn-create d-flex justify-content-center align-items-center gap-1 "
+                                        data-bs-toggle="modal" data-bs-target="#featureModal">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            fill="currentColor" class="bi bi-plus-lg" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                                        </svg> Feature</button>
+                                </div>
+                                <div id="featureList-reporting"></div>
+                            </div>
+                            <div class="text-end">
+                                <button class="btn btn-cancel" type="submit">reset</button>
+                                <button class="btn btn-create" type="submit">Save</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal for Menu -->
+            <div class="modal" id="tabModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <form class="needs-validation" id="menuForm" novalidate>
+                            <!-- Modal Header -->
+                            <div class="modal-header">
+                                <h5 class="modal-title">Create New Menu</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+                            <!-- Modal body -->
+                            <div class="modal-body">
+                                <div>
+                                    <label class="form-label">Name <span class="star">*</span></label>
+                                    <input type="text" class="form-control" id="newTabName"
+                                        placeholder="Enter your menu name" required>
+                                    <div class="invalid-feedback">Please enter your menu name
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-cancel" data-bs-dismiss="modal">Cancel</button>
+                                <button type="submit" class="btn btn-create" id="createTabBtn">
+                                    Create</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- The Modal for feature-->
+            <div class="modal fade" id="featureModal" tabindex="-1" aria-labelledby="featureModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog  modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <form form id="featureForm" novalidate>
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="featureModalLabel">Create New Fields</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="mb-3">
+                                    <label for="fieldType" class="form-label">Type <span class="star">*</span> </label>
+                                    <select class="form-select js-fieldType-placeholder-single" id="fieldType" required>
+                                        <option value="">Choose your item</option>
+                                        <option value="text">Text</option>
+                                        <option value="password">Password</option>
+                                        <option value="date">Date</option>
+                                        <option value="singleCheckbox">SingleCheckbox</option>
+                                        <option value="multipleCheckbox">MultiCheckbox</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please choose your item.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="keyName">Key-name <span class="star">*</span></label>
+                                    <input type="text" class="form-control" id="keyName" required>
+                                    <div class="invalid-feedback">Please enter your keyname.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="featureLabel">Label <span class="star">*</span></label>
+                                    <input type="text" class="form-control" id="featureLabel" required>
+                                    <div class="invalid-feedback">Please enter your label.</div>
+                                </div>
+                                <div class="default-value">
+                                    <label for="featureLabel">Value<span class="star">*</span></label>
+                                    <input type="text" class="form-control " id="featureValue">
+                                    <div class="invalid-feedback">Please enter your value.</div>
+                                </div>
+                                <div class="form-group mb-3" id="valueInputWrapper">
+                                    <!-- Dynamic value input shown here -->
+                                </div>
+                                <div id="multipleOptionsContainer" class="mb-3"></div>
+                                <button type="button" id="addCheckboxOption" class="btn btn-sm btn-create w-auto"
+                                    style="display:none;">Add New Option</button>
+                            </div>
+                            <div class="modal-footer ">
+                                <button type="button" class="btn btn-cancel" data-bs-dismiss="modal">Cancel</button>
+                                <button type="submit" class="btn btn-create">Create</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./js/lib/jquery.min.js"></script>
+    <script src="./js/lib/bootstrap.min.js"></script>
+    <script src="./js/lib/bootstrap-datepicker.min.js"></script>
+    <script src="./js/lib/select2.min.js"></script>
+    <script src="./js/script.js"></script>
+
+
+
+
+
+
+
+</body>
+
+</html>

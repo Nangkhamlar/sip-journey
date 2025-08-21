@@ -1,0 +1,110 @@
+1.Table 
+	-Figma
+		-Learn component
+		-Learn Layout
+	-Code implementation
+                -use HTML
+		-use CSS
+
+2.Changex page
+           -Figma
+		-Learn component
+		-Learn Layout
+
+	    -Code implementation
+                -use HTML
+		-use CSS
+
+3.Layout  
+            - Bootstrap Layout responsive
+	        -Learn Bootstrap
+	        -Learn responsive  
+
+4.Compaign  
+            -Figma
+		-Learn component
+		-Learn Layout
+
+	    -Code implementation
+                -use Bootstrap
+                -use HTML
+		-use CSS
+
+5.Leucine
+              -Library
+                  -learn select2
+                  -learn dataTable
+                  -learn datepicker
+
+              -Code implementation
+                -Learn Bootstrap
+                -use HTML
+		-use CSS
+
+6.General-setting  
+            -Figma
+		-Learn component
+		-Learn Layout
+
+             -Library
+                  -use select2
+                  -use dataTable
+                  -use datepicker
+
+	    -Code implementation
+                -use Bootstrap
+                -use HTML
+		-use CSS
+
+7.General-setting  
+            -Figma
+		-Learn component
+		-Learn Layout
+
+             -Library
+                  -use select2
+                  -use dataTable
+                  -use datepicker
+
+	    -Code implementation
+                -use Bootstrap
+                -use HTML
+		-use CSS
+
+8.Company-management
+            -Figma
+		-Learn component
+		-Learn Layout
+
+             -Library
+                  -use select2
+                  -use dataTable
+                  -use datepicker
+
+	    -Code implementation
+                -use Bootstrap
+                -use HTML
+		-use CSS
+
+9.BookLibrary 
+             -Library
+                  -use select2
+                  -use dataTable
+                  -use datepicker
+
+	    -Code implementation
+                -use Bootstrap
+                -use HTML
+		-use CSS
+
+10.9.BookList
+          
+             -Library
+                  -use select2
+                  -use dataTable
+                  -use datepicker
+
+	    -Code implementation
+                -use Bootstrap
+                -use HTML
+		-use CSS
